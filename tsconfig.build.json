@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "node_modules",
+    "test",
+    "dist",
+    "**/*spec.ts",
+    "src/modules/provider_honor",
+    "src/modules/provider_xsigma",
+    "src/modules/provider_oneapi",
+    "src/modules/provider_568win",
+    "src/modules/provider_saba",
+    "src/modules/callback_honor",
+    "src/modules/callback_xsigma",
+    "src/modules/callback_oneapi",
+    "src/modules/callback_568win",
+    "src/modules/callback_saba",
+    "src/modules/cycle_honor",
+    "src/modules/cycle_saba"
+  ]
+}
